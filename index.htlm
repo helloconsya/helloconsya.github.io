@@ -1,0 +1,172 @@
+<!-- Please paste the full HTML content from your canvas here. --><!DOCTYPE html>
+<html lang="hu">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CONSYA Nail's HUB Agency</title>
+  <style>
+    :root {
+      --primary: #4b4f5c;
+      --secondary: #c7c2b8;
+      --bg: #f7f6f4;
+      --text: #2a2a2a;
+    }
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Inter", sans-serif;
+    }
+    body {
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    header {
+      background: white;
+      padding: 20px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+    header h1 {
+      font-size: 1.3rem;
+      letter-spacing: 1px;
+      color: var(--primary);
+      font-weight: 600;
+    }
+    nav a {
+      margin-left: 25px;
+      text-decoration: none;
+      color: var(--primary);
+      font-weight: 500;
+    }
+    .hero {
+      height: 75vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      padding: 0 10%;
+      background: linear-gradient(to bottom right, #ffffff, #e7e5e3);
+    }
+    .hero h2 {
+      font-size: 2.7rem;
+      font-weight: 700;
+      color: var(--primary);
+    }
+    .hero p {
+      max-width: 600px;
+      margin-top: 15px;
+      font-size: 1.1rem;
+    }
+    .section {
+      padding: 80px 10%;
+    }
+    h3 {
+      font-size: 2rem;
+      margin-bottom: 25px;
+      color: var(--primary);
+      font-weight: 600;
+    }
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 30px;
+    }
+    .card {
+      background: white;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+    }
+    .contact {
+      background: white;
+      padding: 40px;
+      max-width: 600px;
+      border-radius: 12px;
+      box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+    }
+    footer {
+      text-align: center;
+      padding: 30px;
+      color: var(--primary);
+      margin-top: 60px;
+    }
+    @media (max-width: 768px) {
+      header nav {
+        display: flex;
+        flex-direction: column;
+        gap: 1rem;
+      }
+      .hero {
+        padding: 4rem 1rem;
+        text-align: center;
+      }
+      .section {
+        padding: 3rem 1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>CONSYA Nail's HUB Agency</h1>
+    <nav>
+      <a href="#rolunk">Rólunk</a>
+      <a href="#szolgaltatasok">Szolgáltatások</a>
+      <a href="#kapcsolat">Kapcsolat</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h2>Prémium beszerzési központ körmös vállalkozásoknak</h2>
+    <p>A CONSYA Nail's HUB Agency összeköti a professzionális alapanyag beszállítókat a minőséget kereső körmösökkel. Bizalmat építünk, rendszert adunk, átlátható feltételekkel.</p>
+  </section>
+
+  <section id="rolunk" class="section">
+    <h3>Rólunk</h3>
+    <p>A CONSYA Nail's HUB Agency célja, hogy a körmös szakmát profi, kiszámítható, prémium beszerzési háttérrel lássa el. Összegyűjtjük a piacon elérhető legjobb beszállítói ajánlatokat, és egy helyen, strukturált rendszerben adjuk át vállalkozásoknak.</p>
+  </section>
+
+  <section id="szolgaltatasok" class="section">
+    <h3>Mit nyújtunk?</h3>
+    <div class="cards">
+      <div class="card">
+        <h4>Beszállítói tárgyalás</h4>
+        <p>Mi tárgyalunk a cégekkel, hogy a legjobb feltételekhez juthassanak a körmös vállalkozók.</p>
+      </div>
+      <div class="card">
+        <h4>Kedvezményes vásárlás</h4>
+        <p>A közös volumennek köszönhetően komoly kedvezmények érhetők el.</p>
+      </div>
+      <div class="card">
+        <h4>Megbízható információk</h4>
+        <p>Valódi, transzparens ajánlatok – rejtett feltételek nélkül.</p>
+      </div>
+      <div class="card">
+        <h4>Adminisztrációs segítség</h4>
+        <p>Egyszerűsített regisztráció, szerződéskötési támogatás.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="kapcsolat" class="section">
+    <h3>Kapcsolat</h3>
+    <div class="contact">
+      <p><strong>Email:</strong> helloconsya@gmail.com</p>
+      <p><strong>Elérhetőség:</strong> Hétfő–Péntek, 9:00–17:00</p>
+      <p>Írj nekünk, ha szeretnél csatlakozni az első 30 körmös partner közé!</p>
+    </div>
+  </section>
+
+  <footer>
+    © 2025 CONSYA Nail's HUB Agency – Minden jog fenntartva.
+  </footer>
+
+</body>
+</html>
